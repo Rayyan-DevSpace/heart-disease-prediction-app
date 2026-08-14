@@ -1,14 +1,14 @@
-# ❤️ Heart Disease Prediction — Supervised Machine Learning Classification
+# ❤️ HeartScope-AI (Heart Disease Prediction — Supervised Machine Learning Classification)
 
 A fully **self-developed and self-deployed** end-to-end Machine Learning project that predicts whether a patient is likely to have heart disease, based on clinical and diagnostic parameters. The project covers the complete ML lifecycle — from raw data cleaning and exploratory data analysis, to model training/selection, and finally deployment as an interactive web application using **Streamlit**.
 
-🔗 **Live App:** *[https://heartscope-ai.streamlit.app/]*
+🔗 **Live App:** *[heartscope-ai](https://heartscope-ai.streamlit.app/)*
 
 ---
 
 ## 👨‍💻 Developed By
 
-**M. Rayyan Shehzad**
+**Muhammad Rayyan Shehzad**
 
 This project was independently conceptualized, built, trained, evaluated, and deployed — covering data preprocessing, model experimentation, and full-stack deployment of the final solution.
 
