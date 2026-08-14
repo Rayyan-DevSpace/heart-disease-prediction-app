@@ -2,7 +2,7 @@
 
 A fully **self-developed and self-deployed** end-to-end Machine Learning project that predicts whether a patient is likely to have heart disease, based on clinical and diagnostic parameters. The project covers the complete ML lifecycle — from raw data cleaning and exploratory data analysis, to model training/selection, and finally deployment as an interactive web application using **Streamlit**.
 
-🔗 **Live App:** *[Add your Streamlit Cloud link here]*
+🔗 **Live App:** *[https://heartscope-ai.streamlit.app/]*
 
 ---
 
